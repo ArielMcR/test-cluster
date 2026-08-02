@@ -145,7 +145,7 @@ def montar_comparacao(original_rgb, resultados, saida="comparacao_3algoritmos.pn
 
 if __name__ == "__main__":
     PASTA = Path(__file__).parent
-    CAMINHO = PASTA / "praia-do-patacho.png"
+    CAMINHO = PASTA / "praia.jpg"
 
     N_AMOSTRA = 8000
     N_AMOSTRA_AFFINITY = 2500
